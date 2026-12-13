@@ -13,7 +13,7 @@ struct AboutTab: View {
                     Link("GitHub Issues", destination: AppInfo.issuesURL)
                 }
                 LabeledContent("License") {
-                    Link("MIT", destination: AppInfo.licenseURL)
+                    Link("GPL 3.0", destination: AppInfo.licenseURL)
                 }
             } header: {
                 header

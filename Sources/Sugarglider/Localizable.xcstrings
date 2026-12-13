@@ -760,6 +760,9 @@
         }
       }
     },
+    "GPL 3.0" : {
+      "shouldTranslate" : false
+    },
     "Halo" : {
       "localizations" : {
         "de" : {
@@ -1032,9 +1035,6 @@
           }
         }
       }
-    },
-    "MIT" : {
-      "shouldTranslate" : false
     },
     "mmol/L" : {
       "shouldTranslate" : false

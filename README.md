@@ -13,7 +13,7 @@ Your Nightscout blood glucose in the macOS menu bar.
 [![Latest release](https://img.shields.io/github/v/release/nvmddev/sugarglider?sort=semver&label=release)](https://github.com/nvmddev/sugarglider/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/nvmddev/sugarglider/total?label=downloads)](https://github.com/nvmddev/sugarglider/releases)
 [![macOS 26+](https://img.shields.io/badge/macOS-26%2B-000)](#install)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: GPL 3.0](https://img.shields.io/badge/license-GPL%203.0-blue)](LICENSE)
 
 </div>
 
@@ -142,4 +142,7 @@ code fits together and how to write commit messages.
 
 ## License
 
-[MIT](LICENSE)
+Copyright © 2026 Josua Bryner
+
+Sugarglider is licensed under the
+[GNU General Public License, version 3](LICENSE) (GPL 3.0).
