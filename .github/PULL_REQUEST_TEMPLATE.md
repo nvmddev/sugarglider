@@ -30,3 +30,7 @@ A `!` before the colon (or a BREAKING CHANGE trailer) triggers a major bump.
       (if this touches shell scripts or workflows)
 - [ ] `scripts/make-readme-art.sh` and `scripts/make-readme-icon.sh` ran, and the
       changed pictures are committed (if this touches drawing)
+
+## License
+
+- [ ] I agree to the terms in "License of contributions" in CONTRIBUTING.md

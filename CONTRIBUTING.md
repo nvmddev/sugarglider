@@ -11,6 +11,19 @@ change, please open an issue first, so we can agree on the approach.
 Please follow the [code of conduct](CODE_OF_CONDUCT.md). Report security
 problems privately, as [SECURITY.md](SECURITY.md) describes.
 
+## License of contributions
+
+Sugarglider is licensed under the [GPL 3.0](LICENSE). When you send a
+contribution, you agree to these terms:
+
+- You wrote the contribution, or you have the right to give it to the project.
+- You license the contribution under the GPL 3.0.
+- You also give Josua Bryner, who owns the project, a permanent, worldwide,
+  free and irrevocable license to use, change, distribute and sublicense the
+  contribution under other licenses too. This includes commercial and closed
+  source licenses.
+- You keep the copyright. You can still use your contribution as you like.
+
 ## Development setup
 
 You need a Mac with Apple silicon, macOS 26 or later, and Xcode 26 or later.
